@@ -1,0 +1,12 @@
+# Python 3.10 or newer. Install PyTorch with CUDA first from https://pytorch.org (pick your CUDA version).
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+imagehash
+matplotlib
+pyarrow
