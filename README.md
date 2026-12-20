@@ -1,4 +1,4 @@
-# From Data-Rich to Data-Poor Crops: Mango-Pretrained Models for Java Plum and Lychee Leaf Disease Classification
+# Rethinking ImageNet for Data-Scarce Crops: Near-Domain Pretraining Outperforms ImageNet in Low-Data Java Plum Leaf Disease Classification, with Far-Domain Pretraining as a Competitive Alternative
 
 Code for the paper of the same title (FTNCT09, submitted to Procedia Computer Science).
 
@@ -67,8 +67,7 @@ keeping an effective batch size of 32.
 If you use this code, please cite the paper (details will be added after publication):
 
 ```
-M. K. V. Reddy and Ananda Kumar S, "From Data-Rich to Data-Poor Crops: Mango-Pretrained Models for Java Plum
-and Lychee Leaf Disease Classification," FTNCT09, Procedia Computer Science, 2027 (to appear).
+Maram Kamala Vardhan Reddy and Ananda Kumar S, "Rethinking ImageNet for Data-Scarce Crops: Near-Domain Pretraining Outperforms ImageNet in Low-Data Java Plum Leaf Disease Classification, with Far-Domain Pretraining as a Competitive Alternative," FTNCT09, Procedia Computer Science, 2027 (to appear).
 ```
 
 ## Licence
